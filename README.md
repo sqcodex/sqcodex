@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm sqaure 👋  
+**Python Developer | Cybersecurity Enthusiast | CEH in Progress**  
 
-<!--
-**sqcodex/sqcodex** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 I write Python scripts for automation, data scraping, and security tasks.  
+🔒 Learning ethical hacking and penetration testing.  
+📚 Currently studying Mechanical Engineering in China.  
 
-Here are some ideas to get you started:
+## Skills  
+- Python  
+- Web Scraping  
+- Data Automation  
+- Cybersecurity Fundamentals  
+- Linux  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects  
+- [File Organizer Script](https://github.com/sqcodex/python-file-organizer)  
+- [Price Scraper](https://github.com/sqcodex/price-scraper)  
+- [Linux Security Checklist](https://github.com/sqcodex/linux-security-checklist)  
